@@ -1,0 +1,28 @@
+# Nix / direnv
+.direnv/
+result
+result-*
+
+# Local service data (process-compose / postgres)
+.data/
+data/
+process-compose.log
+
+# Go
+backend/bin/
+backend/*.test
+*.out
+
+# Frontend / Node / pnpm
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+
+# Lean / Lake
+verification/.lake/
+
+# OS / Editor
+.DS_Store
+*.swp
+*~
