@@ -1,0 +1,6 @@
+name = "online-shop-spec"
+version = "0.1.0"
+defaultTargets = ["OnlineShopSpec"]
+
+[[lean_lib]]
+name = "OnlineShopSpec"
